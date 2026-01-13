@@ -1,6 +1,6 @@
 module github.com/celogeek/go-comic-converter/v3
 
-go 1.23
+go 1.24
 
 require (
 	github.com/beevik/etree v1.5.0
@@ -12,6 +12,7 @@ require (
 	github.com/raff/pdfreader v0.0.0-20220308062436-033e8ac577f0
 	github.com/schollz/progressbar/v3 v3.18.0
 	github.com/tcnksm/go-latest v0.0.0-20170313132115-e3007ae9052e
+	github.com/vegidio/avif-go v0.0.0-20260104153230-9241dada5213
 	golang.org/x/image v0.24.0
 	gopkg.in/yaml.v3 v3.0.1
 )

@@ -20,6 +20,7 @@ import (
 	"golang.org/x/image/font/gofont/gomonobold"
 	_ "golang.org/x/image/tiff"
 	_ "golang.org/x/image/webp"
+	_ "github.com/vegidio/avif-go"
 
 	"github.com/fogleman/gg"
 	"github.com/golang/freetype/truetype"
@@ -45,7 +46,7 @@ var errNoImagesFound = errors.New("no images found")
 // only accept jpg, png and webp as source file
 func (e ePUBImageProcessor) isSupportedImage(path string) bool {
 	switch strings.ToLower(filepath.Ext(path)) {
-	case ".jpg", ".jpeg", ".png", ".webp", ".tiff":
+	case ".jpg", ".jpeg", ".png", ".webp", ".tiff", ".avif":
 		{
 			return !strings.HasPrefix(filepath.Base(path), ".")
 		}
